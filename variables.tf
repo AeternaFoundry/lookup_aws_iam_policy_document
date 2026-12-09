@@ -78,7 +78,7 @@ EOT
         v.statement == null || alltrue([for item in v.statement : (item.effect == null || (contains(["Allow", "Deny"], item.effect)))])
       )
     ])
-    error_message = "must be one of: Allow, Deny"
+    error_message = "must be one of: \"Allow\", \"Deny\""
   }
   # Note: 3 additional provider-side validators are enforced at apply time but not mirrored as validation{} blocks here (bespoke or non-mechanically-translatable).
 }
